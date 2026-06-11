@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Touchpad Remoto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="app-header">
+            <div>
+                <p class="eyebrow">Touchpad remoto</p>
+                <h1>Controle do PC</h1>
+                <p class="lead">Use o celular como touchpad para mover o mouse do computador em tempo real.</p>
+            </div>
+            <div class="status-panel">
+                <span id="connectionStatus" class="status-badge status-loading">Conectando...</span>
+            </div>
+        </header>
+
+        <section class="touchpad-section">
+            <div class="card">
+                <div id="touchpad" class="touchpad" aria-label="Área de controle do mouse"></div>
+                <p class="hint">Arraste com o dedo para mover o cursor. Use o botão para clicar.</p>
+            </div>
+        </section>
+
+        <section class="actions-section">
+            <button id="clickBtn" class="action-button">Clique</button>
+        </section>
+
+        <footer class="app-footer">
+            <p>Comunicação por WebSocket / TCP e Node.js.</p>
+        </footer>
+    </main>
+
+    <script src="client.js"></script>
+</body>
+</html>
